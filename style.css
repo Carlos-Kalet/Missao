@@ -1,0 +1,102 @@
+/* Variáveis de cores */
+:root {
+    --cor-fundo: #1a1a2e;
+    --cor-texto: #ffffff;
+    --cor-caixa: #16213e;
+    --cor-botao: #0f3460;
+    --cor-botao-hover: #e94560;
+}
+
+/* Reset e estilos globais */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+/* Caixa principal */
+#caixaPrincipal {
+    background-color: var(--cor-caixa);
+    border-radius: 20px;
+    width: 90%;
+    max-width: 800px;
+    padding: 40px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+/* Título */
+h1 {
+    font-size: 2.5rem;
+    margin-bottom: 30px;
+    background: linear-gradient(45deg, #e94560, #0f3460);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* Estilização dos botões */
+button {
+    background-color: var(--cor-botao);
+    color: var(--cor-texto);
+    border: none;
+    border-radius: 10px;
+    padding: 15px 30px;
+    margin: 10px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    min-width: 200px;
+}
+
+button:hover {
+    background-color: var(--cor-botao-hover);
+    transform: scale(1.05);
+}
+
+/* Área de perguntas */
+#caixaDePerguntas {
+    font-size: 1.5rem;
+    margin-bottom: 30px;
+    padding: 20px;
+    background-color: rgba(255, 255, 255, 0.05);
+    border-radius: 15px;
+    min-height: 80px;
+}
+
+/* Área de resultado */
+#caixaDeResultado {
+    margin-top: 30px;
+    padding: 20px;
+    border-radius: 15px;
+    background-color: rgba(233, 69, 96, 0.1);
+    border: 2px solid var(--cor-botao-hover);
+    font-size: 1.1rem;
+    line-height: 1.8;
+}
+
+/* Responsividade */
+@media (max-width: 600px) {
+    #caixaPrincipal {
+        padding: 20px;
+    }
+    
+    h1 {
+        font-size: 2rem;
+    }
+    
+    button {
+        min-width: 100%;
+        margin: 5px 0;
+    }
+}
